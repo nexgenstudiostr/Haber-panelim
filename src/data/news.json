@@ -1,101 +1,227 @@
 [
   {
-    "title": "Spain faces government backed by far right for first time since Franco era – Europe live",
+    "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+    "pubDate": "30.11.2026 23:34:17",
+    "sortDate": 1796081657000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+    "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+    "pubDate": "30.11.2026 23:33:51",
+    "sortDate": 1796081631000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Dezi Freeman: eight people arrested in three states over alleged help to slain fugitive, police say",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb",
+    "pubDate": "30.11.2026 23:11:29",
+    "sortDate": 1796080289000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Jess Wilson’s pledge to scrap First Nations treaty will not save costs, former commissioner says",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/victoria-election-jess-wilson-pledge-to-scrap-first-nations-treaty-ntwnfb",
+    "pubDate": "30.11.2026 23:00:06",
+    "sortDate": 1796079606000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Thomas Noguchi, controversial coroner who performed autopsies on Marilyn Monroe and RFK, dies aged 99",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/thomas-noguchi-coroner-dies-marilyn-monroe-rfk",
+    "pubDate": "30.11.2026 22:33:55",
+    "sortDate": 1796078035000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Powell takes aim at Gove’s legacy with sweeping changes to education in England",
+    "link": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy",
+    "pubDate": "30.11.2026 22:23:38",
+    "sortDate": 1796077418000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
+    "link": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
+    "pubDate": "30.11.2026 22:00:05",
+    "sortDate": 1796076005000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+    "pubDate": "30.11.2026 22:00:05",
+    "sortDate": 1796076005000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+    "pubDate": "30.11.2026 21:23:57",
+    "sortDate": 1796073837000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+    "pubDate": "30.11.2026 20:54:51",
+    "sortDate": 1796072091000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+    "pubDate": "30.11.2026 20:44:12",
+    "sortDate": 1796071452000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+    "pubDate": "30.11.2026 20:20:14",
+    "sortDate": 1796070014000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Spelling and grammar tests for primary school leavers to be scrapped in England",
+    "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+    "pubDate": "30.11.2026 19:59:42",
+    "sortDate": 1796068782000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Millions of public sector workers face wage cut under Labour’s 2.4% pay rise limit",
+    "link": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+    "pubDate": "30.11.2026 19:55:48",
+    "sortDate": 1796068548000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+    "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+    "pubDate": "30.11.2026 19:51:44",
+    "sortDate": 1796068304000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+    "pubDate": "30.11.2026 19:48:14",
+    "sortDate": 1796068094000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Two children found dead in Sydney after woman’s body pulled from water near Wedding Cake Rock",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
+    "pubDate": "30.11.2026 19:46:17",
+    "sortDate": 1796067977000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Italian court fines Netflix over movie joke about Michelangelo’s David’s penis",
+    "link": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+    "pubDate": "30.11.2026 19:45:38",
+    "sortDate": 1796067938000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
+    "link": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+    "pubDate": "30.11.2026 18:21:19",
+    "sortDate": 1796062879000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+    "link": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+    "pubDate": "30.11.2026 17:28:42",
+    "sortDate": 1796059722000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+    "link": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
+    "pubDate": "30.11.2026 16:04:22",
+    "sortDate": 1796054662000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
     "link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-    "pubDate": "30.11.2026 10:38:09",
-    "sortDate": 1796035089000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
-    "link": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-    "pubDate": "30.11.2026 10:36:28",
-    "sortDate": 1796034988000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "‘There’s a lot of nihilism’: debt-laden Derby students fear for their futures",
-    "link": "https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future",
-    "pubDate": "30.11.2026 10:28:44",
-    "sortDate": 1796034524000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Vistry shares plunge as housebuilder seeks £500m cash injection",
-    "link": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
-    "pubDate": "30.11.2026 10:28:31",
-    "sortDate": 1796034511000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
-    "link": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
-    "pubDate": "30.11.2026 10:22:20",
-    "sortDate": 1796034140000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’",
-    "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-    "pubDate": "30.11.2026 10:10:24",
-    "sortDate": 1796033424000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Chancellor to write to households advising them to fix energy bill tariffs",
-    "link": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
-    "pubDate": "30.11.2026 09:44:51",
-    "sortDate": 1796031891000,
+    "pubDate": "30.11.2026 15:19:59",
+    "sortDate": 1796051999000,
     "source": "The Guardian"
   },
   {
     "title": "Xi Jinping invites Kim Jong-un to China for state visit",
     "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-    "pubDate": "30.11.2026 09:13:58",
-    "sortDate": 1796030038000,
+    "pubDate": "30.11.2026 15:10:33",
+    "sortDate": 1796051433000,
     "source": "The Guardian"
   },
   {
-    "title": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
-    "link": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
-    "pubDate": "30.11.2026 08:27:31",
-    "sortDate": 1796027251000,
+    "title": "Kent pupil referred to Prevent after singing Irish protest song at school",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
+    "pubDate": "30.11.2026 14:00:54",
+    "sortDate": 1796047254000,
     "source": "The Guardian"
   },
   {
-    "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
-    "pubDate": "30.11.2026 08:06:24",
-    "sortDate": 1796025984000,
+    "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+    "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+    "pubDate": "30.11.2026 12:03:53",
+    "sortDate": 1796040233000,
     "source": "The Guardian"
   },
   {
-    "title": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
-    "pubDate": "30.11.2026 07:58:14",
-    "sortDate": 1796025494000,
-    "source": "The Guardian"
+    "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+    "pubDate": "30.11.2026 12:00:00",
+    "sortDate": 1796040000000,
+    "source": "UN News"
   },
   {
-    "title": "Spanish general election 2026: full results",
-    "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-    "pubDate": "30.11.2026 07:44:45",
-    "sortDate": 1796024685000,
-    "source": "The Guardian"
+    "title": "Access is key to ending AIDS, UN warns, in call to action",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+    "pubDate": "30.11.2026 12:00:00",
+    "sortDate": 1796040000000,
+    "source": "UN News"
   },
   {
-    "title": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout",
-    "pubDate": "30.11.2026 07:31:31",
-    "sortDate": 1796023891000,
-    "source": "The Guardian"
+    "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+    "pubDate": "30.11.2026 12:00:00",
+    "sortDate": 1796040000000,
+    "source": "UN News"
   },
   {
-    "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
-    "pubDate": "30.11.2026 06:40:57",
-    "sortDate": 1796020857000,
-    "source": "The Guardian"
+    "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+    "pubDate": "30.11.2026 12:00:00",
+    "sortDate": 1796040000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+    "pubDate": "30.11.2026 12:00:00",
+    "sortDate": 1796040000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+    "pubDate": "30.11.2026 12:00:00",
+    "sortDate": 1796040000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+    "pubDate": "30.11.2026 12:00:00",
+    "sortDate": 1796040000000,
+    "source": "UN News"
   },
   {
     "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -112,59 +238,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-    "link": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
-    "pubDate": "30.11.2026 03:17:40",
-    "sortDate": 1796008660000,
-    "source": "The Guardian"
-  },
-  {
     "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
     "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
     "pubDate": "30.11.2026 01:47:56",
     "sortDate": 1796003276000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Triumph of the right in Spain will send shockwaves across Europe",
-    "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
-    "pubDate": "30.11.2026 00:00:22",
-    "sortDate": 1795996822000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
-    "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-    "pubDate": "29.11.2026 23:47:35",
-    "sortDate": 1795996055000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
-    "pubDate": "29.11.2026 20:53:16",
-    "sortDate": 1795985596000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
-    "pubDate": "29.11.2026 18:33:17",
-    "sortDate": 1795977197000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-    "pubDate": "29.11.2026 17:48:30",
-    "sortDate": 1795974510000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-    "pubDate": "29.11.2026 16:39:45",
-    "sortDate": 1795970385000,
     "source": "The Guardian"
   },
   {
@@ -182,18 +259,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
-    "link": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
-    "pubDate": "29.11.2026 13:00:11",
-    "sortDate": 1795957211000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Mamdani makes strides on criminal justice efforts – after criticism from the left",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
-    "pubDate": "29.11.2026 13:00:10",
-    "sortDate": 1795957210000,
-    "source": "The Guardian"
+    "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+    "pubDate": "29.11.2026 12:00:00",
+    "sortDate": 1795953600000,
+    "source": "UN News"
   },
   {
     "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
@@ -235,20 +305,6 @@
     "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
     "pubDate": "28.11.2026 18:44:41",
     "sortDate": 1795891481000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-    "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-    "pubDate": "28.11.2026 16:00:44",
-    "sortDate": 1795881644000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Argentina fails to block oil drilling off Falkland Islands",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-    "pubDate": "28.11.2026 13:22:10",
-    "sortDate": 1795872130000,
     "source": "The Guardian"
   },
   {
@@ -466,62 +522,6 @@
     "link": "https://news.un.org/feed/view/en/story/2026/11/1168865",
     "pubDate": "24.11.2026 12:00:00",
     "sortDate": 1795521600000,
-    "source": "UN News"
-  },
-  {
-    "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168864",
-    "pubDate": "24.11.2026 12:00:00",
-    "sortDate": 1795521600000,
-    "source": "UN News"
-  },
-  {
-    "title": "Five women killed every hour by partners or family members",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168863",
-    "pubDate": "24.11.2026 12:00:00",
-    "sortDate": 1795521600000,
-    "source": "UN News"
-  },
-  {
-    "title": "Gaza war has undone 77 years of human development, UN warns",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-    "pubDate": "23.11.2026 12:00:00",
-    "sortDate": 1795435200000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168861",
-    "pubDate": "23.11.2026 12:00:00",
-    "sortDate": 1795435200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-    "pubDate": "23.11.2026 12:00:00",
-    "sortDate": 1795435200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Heavy fighting in Ituri traps DR Congo Ebola responders: WHO",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168858",
-    "pubDate": "23.11.2026 12:00:00",
-    "sortDate": 1795435200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Libya: UN mission urges probe into Benghazi port attacks",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168857",
-    "pubDate": "23.11.2026 12:00:00",
-    "sortDate": 1795435200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-    "pubDate": "22.11.2026 12:00:00",
-    "sortDate": 1795348800000,
     "source": "UN News"
   }
 ]
