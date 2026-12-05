@@ -1,30 +1,128 @@
 [
   {
-    "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-    "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
-    "pubDate": "05.12.2026 08:00:21",
-    "sortDate": 1796457621000,
+    "title": "New York City chef dies after being beaten by youths in subway station",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+    "pubDate": "05.12.2026 17:09:04",
+    "sortDate": 1796490544000,
     "source": "The Guardian"
   },
   {
-    "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-    "pubDate": "05.12.2026 07:24:13",
-    "sortDate": 1796455453000,
+    "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+    "link": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+    "pubDate": "05.12.2026 17:00:31",
+    "sortDate": 1796490031000,
     "source": "The Guardian"
   },
   {
-    "title": "FT journalists escalate row over order to return to office four days a week",
-    "link": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
-    "pubDate": "05.12.2026 07:00:20",
-    "sortDate": 1796454020000,
+    "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+    "pubDate": "05.12.2026 16:52:34",
+    "sortDate": 1796489554000,
     "source": "The Guardian"
   },
   {
-    "title": "Trump picks Mike Waltz as next White House press secretary",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-    "pubDate": "05.12.2026 06:57:50",
-    "sortDate": 1796453870000,
+    "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+    "pubDate": "05.12.2026 16:49:57",
+    "sortDate": 1796489397000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+    "pubDate": "05.12.2026 16:42:30",
+    "sortDate": 1796488950000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+    "pubDate": "05.12.2026 16:39:24",
+    "sortDate": 1796488764000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+    "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+    "pubDate": "05.12.2026 16:23:16",
+    "sortDate": 1796487796000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
+    "pubDate": "05.12.2026 16:22:27",
+    "sortDate": 1796487747000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+    "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+    "pubDate": "05.12.2026 15:56:01",
+    "sortDate": 1796486161000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+    "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+    "pubDate": "05.12.2026 15:20:27",
+    "sortDate": 1796484027000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+    "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+    "pubDate": "05.12.2026 14:07:48",
+    "sortDate": 1796479668000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+    "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+    "pubDate": "05.12.2026 13:49:14",
+    "sortDate": 1796478554000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+    "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+    "pubDate": "05.12.2026 13:01:34",
+    "sortDate": 1796475694000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+    "pubDate": "05.12.2026 12:52:49",
+    "sortDate": 1796475169000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
+    "pubDate": "05.12.2026 12:00:25",
+    "sortDate": 1796472025000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+    "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+    "pubDate": "05.12.2026 11:00:24",
+    "sortDate": 1796468424000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+    "link": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+    "pubDate": "05.12.2026 10:00:24",
+    "sortDate": 1796464824000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+    "link": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+    "pubDate": "05.12.2026 10:00:23",
+    "sortDate": 1796464823000,
     "source": "The Guardian"
   },
   {
@@ -32,20 +130,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
     "pubDate": "05.12.2026 06:33:58",
     "sortDate": 1796452438000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
-    "link": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
-    "pubDate": "05.12.2026 06:00:19",
-    "sortDate": 1796450419000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-    "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
-    "pubDate": "05.12.2026 05:00:16",
-    "sortDate": 1796446816000,
     "source": "The Guardian"
   },
   {
@@ -63,20 +147,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-    "pubDate": "05.12.2026 03:01:07",
-    "sortDate": 1796439667000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Trump strongly defends war with Iran even after midterms drubbing",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
-    "pubDate": "05.12.2026 02:37:29",
-    "sortDate": 1796438249000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
     "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
     "pubDate": "05.12.2026 02:32:25",
@@ -84,59 +154,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
-    "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
-    "pubDate": "05.12.2026 02:04:44",
-    "sortDate": 1796436284000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
-    "pubDate": "05.12.2026 00:11:21",
-    "sortDate": 1796429481000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
-    "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
-    "pubDate": "04.12.2026 23:38:44",
-    "sortDate": 1796427524000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-    "link": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-    "pubDate": "04.12.2026 19:14:04",
-    "sortDate": 1796411644000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-    "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-    "pubDate": "04.12.2026 18:49:14",
-    "sortDate": 1796410154000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
     "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
     "pubDate": "04.12.2026 18:38:47",
     "sortDate": 1796409527000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Girl dies after incident on small boat trying to cross Channel",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-    "pubDate": "04.12.2026 18:08:58",
-    "sortDate": 1796407738000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-    "link": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-    "pubDate": "04.12.2026 17:33:32",
-    "sortDate": 1796405612000,
     "source": "The Guardian"
   },
   {
@@ -180,6 +201,13 @@
     "pubDate": "04.12.2026 13:55:17",
     "sortDate": 1796392517000,
     "source": "The Guardian"
+  },
+  {
+    "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+    "pubDate": "04.12.2026 12:00:00",
+    "sortDate": 1796385600000,
+    "source": "UN News"
   },
   {
     "title": "Gaza: Suspected meningitis cases quadruple",
@@ -266,13 +294,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-    "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-    "pubDate": "03.12.2026 13:55:56",
-    "sortDate": 1796306156000,
-    "source": "The Guardian"
-  },
-  {
     "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168929",
     "pubDate": "03.12.2026 12:00:00",
@@ -315,13 +336,6 @@
     "source": "UN News"
   },
   {
-    "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-    "link": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-    "pubDate": "03.12.2026 11:02:37",
-    "sortDate": 1796295757000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Thousands missing since Nepal flood disaster declared dead",
     "link": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
     "pubDate": "03.12.2026 10:29:57",
@@ -333,13 +347,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
     "pubDate": "03.12.2026 05:00:42",
     "sortDate": 1796274042000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-    "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-    "pubDate": "03.12.2026 03:00:38",
-    "sortDate": 1796266838000,
     "source": "The Guardian"
   },
   {
@@ -501,13 +508,6 @@
     "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
     "pubDate": "30.11.2026 12:00:00",
     "sortDate": 1796040000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168890",
-    "pubDate": "29.11.2026 12:00:00",
-    "sortDate": 1795953600000,
     "source": "UN News"
   },
   {
