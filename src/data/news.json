@@ -1,16 +1,93 @@
 [
   {
-    "title": "Protests outside Ronald Reagan presidential library as Trump arrives for speech in California – US politics live",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-    "pubDate": "05.12.2026 00:12:55",
-    "sortDate": 1796429575000,
+    "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+    "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
+    "pubDate": "05.12.2026 08:00:21",
+    "sortDate": 1796457621000,
     "source": "The Guardian"
   },
   {
-    "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+    "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
     "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-    "pubDate": "05.12.2026 00:11:40",
-    "sortDate": 1796429500000,
+    "pubDate": "05.12.2026 07:24:13",
+    "sortDate": 1796455453000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "FT journalists escalate row over order to return to office four days a week",
+    "link": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+    "pubDate": "05.12.2026 07:00:20",
+    "sortDate": 1796454020000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump picks Mike Waltz as next White House press secretary",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+    "pubDate": "05.12.2026 06:57:50",
+    "sortDate": 1796453870000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+    "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+    "pubDate": "05.12.2026 06:33:58",
+    "sortDate": 1796452438000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
+    "link": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
+    "pubDate": "05.12.2026 06:00:19",
+    "sortDate": 1796450419000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+    "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+    "pubDate": "05.12.2026 05:00:16",
+    "sortDate": 1796446816000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "At least two Australians among miners taken hostage in Pakistan",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+    "pubDate": "05.12.2026 04:46:18",
+    "sortDate": 1796445978000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+    "pubDate": "05.12.2026 04:23:36",
+    "sortDate": 1796444616000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+    "pubDate": "05.12.2026 03:01:07",
+    "sortDate": 1796439667000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump strongly defends war with Iran even after midterms drubbing",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+    "pubDate": "05.12.2026 02:37:29",
+    "sortDate": 1796438249000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+    "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+    "pubDate": "05.12.2026 02:32:25",
+    "sortDate": 1796437945000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+    "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+    "pubDate": "05.12.2026 02:04:44",
+    "sortDate": 1796436284000,
     "source": "The Guardian"
   },
   {
@@ -21,38 +98,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
-    "pubDate": "04.12.2026 23:51:28",
-    "sortDate": 1796428288000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
     "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
     "pubDate": "04.12.2026 23:38:44",
     "sortDate": 1796427524000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
-    "pubDate": "04.12.2026 23:19:36",
-    "sortDate": 1796426376000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Trump vows to intervene in removal of John Wayne’s name from Orange county airport",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-    "pubDate": "04.12.2026 23:06:21",
-    "sortDate": 1796425581000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Burnham delays water industry bill after demanding route to public ownership",
-    "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-    "pubDate": "04.12.2026 19:37:56",
-    "sortDate": 1796413076000,
     "source": "The Guardian"
   },
   {
@@ -77,24 +126,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
-    "link": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
-    "pubDate": "04.12.2026 18:16:11",
-    "sortDate": 1796408171000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Girl dies after incident on small boat trying to cross Channel",
     "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
     "pubDate": "04.12.2026 18:08:58",
     "sortDate": 1796407738000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
-    "link": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
-    "pubDate": "04.12.2026 18:00:03",
-    "sortDate": 1796407203000,
     "source": "The Guardian"
   },
   {
@@ -109,13 +144,6 @@
     "link": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
     "pubDate": "04.12.2026 17:11:00",
     "sortDate": 1796404260000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Five killed in fire at Russian nuclear research centre",
-    "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-    "pubDate": "04.12.2026 16:07:39",
-    "sortDate": 1796400459000,
     "source": "The Guardian"
   },
   {
@@ -203,38 +231,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-    "pubDate": "04.12.2026 07:00:38",
-    "sortDate": 1796367638000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-    "pubDate": "04.12.2026 05:42:14",
-    "sortDate": 1796362934000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
     "link": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
     "pubDate": "04.12.2026 05:24:48",
     "sortDate": 1796361888000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-    "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-    "pubDate": "04.12.2026 05:24:32",
-    "sortDate": 1796361872000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-    "pubDate": "04.12.2026 04:11:09",
-    "sortDate": 1796357469000,
     "source": "The Guardian"
   },
   {
