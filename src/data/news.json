@@ -1,30 +1,184 @@
 [
   {
-    "title": "Gadi Eisenkot becomes Israel’s new prime minister, ousting Benjamin Netanyahu after winning key Knesset vote – live",
-    "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-    "pubDate": "10.12.2026 21:22:27",
-    "sortDate": 1796937747000,
+    "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
+    "link": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+    "pubDate": "11.12.2026 11:14:40",
+    "sortDate": 1796987680000,
     "source": "The Guardian"
   },
   {
-    "title": "More than a dozen House Republicans sink key procedural vote on defense policy bill – US politics live",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-    "pubDate": "10.12.2026 20:48:49",
-    "sortDate": 1796935729000,
+    "title": "French PM survives no-confidence motions over social security budget plans for 2027 – Europe live",
+    "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+    "pubDate": "11.12.2026 11:10:57",
+    "sortDate": 1796987457000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+    "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+    "pubDate": "11.12.2026 11:04:05",
+    "sortDate": 1796987045000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "AI is about to bestow income inequality we’ve never seen before",
+    "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+    "pubDate": "11.12.2026 11:00:04",
+    "sortDate": 1796986804000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Family of Jacky Jie Cai Liang urge people outraged after chef’s brutal killing to come together",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/jacky-jie-cai-liang-new-york-unity",
+    "pubDate": "11.12.2026 11:00:04",
+    "sortDate": 1796986804000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+    "pubDate": "11.12.2026 10:55:11",
+    "sortDate": 1796986511000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
+    "pubDate": "11.12.2026 10:49:59",
+    "sortDate": 1796986199000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+    "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+    "pubDate": "11.12.2026 10:47:02",
+    "sortDate": 1796986022000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+    "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+    "pubDate": "11.12.2026 10:32:12",
+    "sortDate": 1796985132000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+    "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+    "pubDate": "11.12.2026 10:10:35",
+    "sortDate": 1796983835000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+    "pubDate": "11.12.2026 09:37:53",
+    "sortDate": 1796981873000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+    "link": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+    "pubDate": "11.12.2026 08:53:06",
+    "sortDate": 1796979186000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+    "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+    "pubDate": "11.12.2026 08:36:51",
+    "sortDate": 1796978211000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "At least 200 UK shopping centres need major redevelopment, experts say",
+    "link": "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
+    "pubDate": "11.12.2026 08:00:09",
+    "sortDate": 1796976009000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "UK economy stalled in October as consumers faced higher energy costs",
+    "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+    "pubDate": "11.12.2026 07:01:21",
+    "sortDate": 1796972481000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+    "pubDate": "11.12.2026 06:45:24",
+    "sortDate": 1796971524000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+    "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+    "pubDate": "11.12.2026 06:44:48",
+    "sortDate": 1796971488000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+    "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+    "pubDate": "11.12.2026 06:23:16",
+    "sortDate": 1796970196000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+    "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+    "pubDate": "11.12.2026 06:16:00",
+    "sortDate": 1796969760000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+    "pubDate": "11.12.2026 06:05:18",
+    "sortDate": 1796969118000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
+    "pubDate": "11.12.2026 06:00:49",
+    "sortDate": 1796968849000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+    "pubDate": "11.12.2026 05:39:56",
+    "sortDate": 1796967596000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Burnham expected to be drawn into battle over new UN secretary general",
+    "link": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+    "pubDate": "11.12.2026 05:00:47",
+    "sortDate": 1796965247000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+    "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+    "pubDate": "11.12.2026 04:54:06",
+    "sortDate": 1796964846000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "World leaders welcome Eisenkot’s election – as it happened",
+    "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "pubDate": "11.12.2026 02:40:37",
+    "sortDate": 1796956837000,
     "source": "The Guardian"
   },
   {
     "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
     "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-    "pubDate": "10.12.2026 20:28:53",
-    "sortDate": 1796934533000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
-    "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-    "pubDate": "10.12.2026 20:24:42",
-    "sortDate": 1796934282000,
+    "pubDate": "10.12.2026 22:55:10",
+    "sortDate": 1796943310000,
     "source": "The Guardian"
   },
   {
@@ -49,45 +203,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
-    "pubDate": "10.12.2026 20:06:44",
-    "sortDate": 1796933204000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "US ends temporary protected status for eligible Lebanese people",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
-    "pubDate": "10.12.2026 19:50:03",
-    "sortDate": 1796932203000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
-    "link": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
-    "pubDate": "10.12.2026 19:50:00",
-    "sortDate": 1796932200000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
     "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
     "pubDate": "10.12.2026 19:24:11",
     "sortDate": 1796930651000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
-    "link": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
-    "pubDate": "10.12.2026 19:16:18",
-    "sortDate": 1796930178000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Trump seeks harsher sentences for minors after New York subway killing",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
-    "pubDate": "10.12.2026 19:03:15",
-    "sortDate": 1796929395000,
     "source": "The Guardian"
   },
   {
@@ -98,31 +217,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
-    "pubDate": "10.12.2026 18:33:50",
-    "sortDate": 1796927630000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "UK politics: Khan must defend ‘decade of underperformance’ if he runs again, says Tories’ Cleverly – as it happened",
-    "link": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-    "pubDate": "10.12.2026 18:05:47",
-    "sortDate": 1796925947000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
     "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
     "pubDate": "10.12.2026 17:42:51",
     "sortDate": 1796924571000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-    "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-    "pubDate": "10.12.2026 17:35:49",
-    "sortDate": 1796924149000,
     "source": "The Guardian"
   },
   {
@@ -133,41 +231,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
-    "link": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
-    "pubDate": "10.12.2026 17:14:40",
-    "sortDate": 1796922880000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Palestine Action activists’ sentencing corrupts the definition of terrorism, court told",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/10/palestine-action-activists-sentencing-corrupts-the-definition-of-terrorism-court-told",
-    "pubDate": "10.12.2026 16:45:22",
-    "sortDate": 1796921122000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-    "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-    "pubDate": "10.12.2026 16:23:31",
-    "sortDate": 1796919811000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-    "link": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
-    "pubDate": "10.12.2026 14:00:31",
-    "sortDate": 1796911231000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
-    "pubDate": "10.12.2026 14:00:30",
-    "sortDate": 1796911230000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
     "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
     "pubDate": "10.12.2026 12:00:27",
@@ -175,31 +238,73 @@
     "source": "The Guardian"
   },
   {
-    "title": "Gina Rinehart claims victory after eldest children drop claim for mine royalties",
-    "link": "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties",
-    "pubDate": "10.12.2026 11:34:51",
-    "sortDate": 1796902491000,
-    "source": "The Guardian"
+    "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
   },
   {
-    "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
-    "pubDate": "10.12.2026 11:30:26",
-    "sortDate": 1796902226000,
-    "source": "The Guardian"
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
+  },
+  {
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
+  },
+  {
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
+  },
+  {
+    "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168977",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Afghanistan in the spotlight",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
+  },
+  {
+    "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
+  },
+  {
+    "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+    "pubDate": "10.12.2026 12:00:00",
+    "sortDate": 1796904000000,
+    "source": "UN News"
   },
   {
     "title": "Chileans turn on far-right president who took power after election landslide",
     "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
     "pubDate": "10.12.2026 11:00:26",
     "sortDate": 1796900426000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-    "pubDate": "10.12.2026 09:28:31",
-    "sortDate": 1796894911000,
     "source": "The Guardian"
   },
   {
@@ -245,13 +350,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
-    "link": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-    "pubDate": "10.12.2026 00:01:12",
-    "sortDate": 1796860872000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Colombia president says his helicopter targeted in drone attack",
     "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
     "pubDate": "09.12.2026 23:29:12",
@@ -259,18 +357,53 @@
     "source": "The Guardian"
   },
   {
-    "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-    "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-    "pubDate": "09.12.2026 22:21:04",
-    "sortDate": 1796854864000,
-    "source": "The Guardian"
+    "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+    "pubDate": "09.12.2026 12:00:00",
+    "sortDate": 1796817600000,
+    "source": "UN News"
   },
   {
-    "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
-    "pubDate": "09.12.2026 19:26:48",
-    "sortDate": 1796844408000,
-    "source": "The Guardian"
+    "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+    "pubDate": "09.12.2026 12:00:00",
+    "sortDate": 1796817600000,
+    "source": "UN News"
+  },
+  {
+    "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+    "pubDate": "09.12.2026 12:00:00",
+    "sortDate": 1796817600000,
+    "source": "UN News"
+  },
+  {
+    "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+    "pubDate": "09.12.2026 12:00:00",
+    "sortDate": 1796817600000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+    "pubDate": "09.12.2026 12:00:00",
+    "sortDate": 1796817600000,
+    "source": "UN News"
+  },
+  {
+    "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+    "pubDate": "09.12.2026 12:00:00",
+    "sortDate": 1796817600000,
+    "source": "UN News"
+  },
+  {
+    "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+    "pubDate": "09.12.2026 12:00:00",
+    "sortDate": 1796817600000,
+    "source": "UN News"
   },
   {
     "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
@@ -280,18 +413,67 @@
     "source": "The Guardian"
   },
   {
-    "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-    "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-    "pubDate": "09.12.2026 04:31:29",
-    "sortDate": 1796790689000,
-    "source": "The Guardian"
+    "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
   },
   {
-    "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
-    "link": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-    "pubDate": "09.12.2026 02:14:23",
-    "sortDate": 1796782463000,
-    "source": "The Guardian"
+    "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Nearly 4 million Syrians return home two years after political transition",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
+  },
+  {
+    "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Aiming Higher initiative increases education opportunities for young refugees",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
+  },
+  {
+    "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+    "pubDate": "08.12.2026 12:00:00",
+    "sortDate": 1796731200000,
+    "source": "UN News"
   },
   {
     "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
@@ -301,17 +483,45 @@
     "source": "The Guardian"
   },
   {
+    "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+    "pubDate": "07.12.2026 12:00:00",
+    "sortDate": 1796644800000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+    "pubDate": "07.12.2026 12:00:00",
+    "sortDate": 1796644800000,
+    "source": "UN News"
+  },
+  {
+    "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+    "pubDate": "07.12.2026 12:00:00",
+    "sortDate": 1796644800000,
+    "source": "UN News"
+  },
+  {
+    "title": "Live: Myanmar crisis in the spotlight",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+    "pubDate": "07.12.2026 12:00:00",
+    "sortDate": 1796644800000,
+    "source": "UN News"
+  },
+  {
+    "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+    "pubDate": "07.12.2026 12:00:00",
+    "sortDate": 1796644800000,
+    "source": "UN News"
+  },
+  {
     "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
     "link": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
     "pubDate": "06.12.2026 13:00:57",
     "sortDate": 1796562057000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-    "pubDate": "06.12.2026 09:43:22",
-    "sortDate": 1796550202000,
     "source": "The Guardian"
   }
 ]
