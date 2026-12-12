@@ -1,58 +1,177 @@
 [
   {
-    "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-    "link": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-    "pubDate": "11.12.2026 11:14:40",
-    "sortDate": 1796987680000,
+    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "pubDate": "12.12.2026 03:13:27",
+    "sortDate": 1797045207000,
     "source": "The Guardian"
   },
   {
-    "title": "French PM survives no-confidence motions over social security budget plans for 2027 – Europe live",
-    "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-    "pubDate": "11.12.2026 11:10:57",
-    "sortDate": 1796987457000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
-    "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
-    "pubDate": "11.12.2026 11:04:05",
-    "sortDate": 1796987045000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "AI is about to bestow income inequality we’ve never seen before",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-    "pubDate": "11.12.2026 11:00:04",
-    "sortDate": 1796986804000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Family of Jacky Jie Cai Liang urge people outraged after chef’s brutal killing to come together",
-    "link": "https://www.theguardian.com/us-news/2026/dec/11/jacky-jie-cai-liang-new-york-unity",
-    "pubDate": "11.12.2026 11:00:04",
-    "sortDate": 1796986804000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+    "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-    "pubDate": "11.12.2026 10:55:11",
-    "sortDate": 1796986511000,
+    "pubDate": "12.12.2026 02:59:35",
+    "sortDate": 1797044375000,
     "source": "The Guardian"
   },
   {
-    "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
-    "link": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
-    "pubDate": "11.12.2026 10:49:59",
-    "sortDate": 1796986199000,
+    "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+    "pubDate": "12.12.2026 02:48:22",
+    "sortDate": 1797043702000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "US Senate passes short-term measure to avoid government shutdown",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+    "pubDate": "12.12.2026 02:00:15",
+    "sortDate": 1797040815000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
+    "pubDate": "12.12.2026 01:43:43",
+    "sortDate": 1797039823000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+    "link": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+    "pubDate": "12.12.2026 00:01:12",
+    "sortDate": 1797033672000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
+    "link": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+    "pubDate": "11.12.2026 23:13:16",
+    "sortDate": 1797030796000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "A-level and GCSE exams could feature more multiple choice questions",
+    "link": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+    "pubDate": "11.12.2026 21:57:41",
+    "sortDate": 1797026261000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+    "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+    "pubDate": "11.12.2026 21:41:24",
+    "sortDate": 1797025284000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+    "pubDate": "11.12.2026 20:54:06",
+    "sortDate": 1797022446000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+    "link": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+    "pubDate": "11.12.2026 20:15:10",
+    "sortDate": 1797020110000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+    "pubDate": "11.12.2026 17:51:37",
+    "sortDate": 1797011497000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+    "link": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+    "pubDate": "11.12.2026 17:26:22",
+    "sortDate": 1797009982000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+    "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+    "pubDate": "11.12.2026 16:40:42",
+    "sortDate": 1797007242000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+    "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+    "pubDate": "11.12.2026 15:48:47",
+    "sortDate": 1797004127000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "French journalist accused of making up visit to North Korea for new book",
+    "link": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+    "pubDate": "11.12.2026 13:29:19",
+    "sortDate": 1796995759000,
     "source": "The Guardian"
   },
   {
     "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
     "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-    "pubDate": "11.12.2026 10:47:02",
-    "sortDate": 1796986022000,
+    "pubDate": "11.12.2026 13:08:44",
+    "sortDate": 1796994524000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+    "pubDate": "11.12.2026 12:00:06",
+    "sortDate": 1796990406000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+    "pubDate": "11.12.2026 12:00:00",
+    "sortDate": 1796990400000,
+    "source": "UN News"
+  },
+  {
+    "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+    "pubDate": "11.12.2026 12:00:00",
+    "sortDate": 1796990400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Syria’s fragile progress",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+    "pubDate": "11.12.2026 12:00:00",
+    "sortDate": 1796990400000,
+    "source": "UN News"
+  },
+  {
+    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+    "pubDate": "11.12.2026 12:00:00",
+    "sortDate": 1796990400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+    "pubDate": "11.12.2026 12:00:00",
+    "sortDate": 1796990400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+    "pubDate": "11.12.2026 12:00:00",
+    "sortDate": 1796990400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+    "pubDate": "11.12.2026 11:48:18",
+    "sortDate": 1796989698000,
     "source": "The Guardian"
   },
   {
@@ -60,13 +179,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
     "pubDate": "11.12.2026 10:32:12",
     "sortDate": 1796985132000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-    "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-    "pubDate": "11.12.2026 10:10:35",
-    "sortDate": 1796983835000,
     "source": "The Guardian"
   },
   {
@@ -88,20 +200,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
     "pubDate": "11.12.2026 08:36:51",
     "sortDate": 1796978211000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "At least 200 UK shopping centres need major redevelopment, experts say",
-    "link": "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
-    "pubDate": "11.12.2026 08:00:09",
-    "sortDate": 1796976009000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "UK economy stalled in October as consumers faced higher energy costs",
-    "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-    "pubDate": "11.12.2026 07:01:21",
-    "sortDate": 1796972481000,
     "source": "The Guardian"
   },
   {
@@ -140,13 +238,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
-    "pubDate": "11.12.2026 06:00:49",
-    "sortDate": 1796968849000,
-    "source": "The Guardian"
-  },
-  {
     "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
     "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
     "pubDate": "11.12.2026 05:39:56",
@@ -182,13 +273,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-    "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-    "pubDate": "10.12.2026 20:24:24",
-    "sortDate": 1796934264000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
     "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
     "pubDate": "10.12.2026 20:13:00",
@@ -203,31 +287,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-    "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-    "pubDate": "10.12.2026 19:24:11",
-    "sortDate": 1796930651000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
-    "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-    "pubDate": "10.12.2026 18:59:41",
-    "sortDate": 1796929181000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
     "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
     "pubDate": "10.12.2026 17:42:51",
     "sortDate": 1796924571000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-    "link": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
-    "pubDate": "10.12.2026 17:22:57",
-    "sortDate": 1796923377000,
     "source": "The Guardian"
   },
   {
@@ -329,31 +392,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-    "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-    "pubDate": "10.12.2026 06:00:19",
-    "sortDate": 1796882419000,
-    "source": "The Guardian"
-  },
-  {
     "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
     "link": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
     "pubDate": "10.12.2026 01:56:53",
     "sortDate": 1796867813000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
-    "link": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
-    "pubDate": "10.12.2026 01:08:08",
-    "sortDate": 1796864888000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Colombia president says his helicopter targeted in drone attack",
-    "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-    "pubDate": "09.12.2026 23:29:12",
-    "sortDate": 1796858952000,
     "source": "The Guardian"
   },
   {
@@ -469,53 +511,11 @@
     "source": "UN News"
   },
   {
-    "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
-    "pubDate": "08.12.2026 12:00:00",
-    "sortDate": 1796731200000,
-    "source": "UN News"
-  },
-  {
     "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
     "link": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
     "pubDate": "08.12.2026 07:30:53",
     "sortDate": 1796715053000,
     "source": "The Guardian"
-  },
-  {
-    "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168951",
-    "pubDate": "07.12.2026 12:00:00",
-    "sortDate": 1796644800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-    "pubDate": "07.12.2026 12:00:00",
-    "sortDate": 1796644800000,
-    "source": "UN News"
-  },
-  {
-    "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-    "pubDate": "07.12.2026 12:00:00",
-    "sortDate": 1796644800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Live: Myanmar crisis in the spotlight",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-    "pubDate": "07.12.2026 12:00:00",
-    "sortDate": 1796644800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-    "pubDate": "07.12.2026 12:00:00",
-    "sortDate": 1796644800000,
-    "source": "UN News"
   },
   {
     "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
