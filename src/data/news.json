@@ -1,9 +1,72 @@
 [
   {
+    "title": "Victorian Labor accused of ‘learning nothing’ from election drubbing as members denied a say in picking new leader",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
+    "pubDate": "17.12.2026 03:47:53",
+    "sortDate": 1797479273000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
+    "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+    "pubDate": "17.12.2026 03:46:24",
+    "sortDate": 1797479184000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+    "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+    "pubDate": "17.12.2026 03:12:57",
+    "sortDate": 1797477177000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+    "pubDate": "17.12.2026 03:07:49",
+    "sortDate": 1797476869000,
+    "source": "The Guardian"
+  },
+  {
     "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
     "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-    "pubDate": "16.12.2026 23:29:28",
-    "sortDate": 1797463768000,
+    "pubDate": "17.12.2026 02:49:36",
+    "sortDate": 1797475776000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+    "pubDate": "17.12.2026 02:05:08",
+    "sortDate": 1797473108000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+    "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+    "pubDate": "17.12.2026 00:01:58",
+    "sortDate": 1797465718000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+    "link": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+    "pubDate": "17.12.2026 00:01:58",
+    "sortDate": 1797465718000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+    "pubDate": "17.12.2026 00:01:58",
+    "sortDate": 1797465718000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+    "pubDate": "16.12.2026 23:44:59",
+    "sortDate": 1797464699000,
     "source": "The Guardian"
   },
   {
@@ -14,38 +77,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-    "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-    "pubDate": "16.12.2026 23:09:10",
-    "sortDate": 1797462550000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
     "link": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
     "pubDate": "16.12.2026 23:07:00",
     "sortDate": 1797462420000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
-    "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-    "pubDate": "16.12.2026 23:01:34",
-    "sortDate": 1797462094000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
-    "pubDate": "16.12.2026 22:54:43",
-    "sortDate": 1797461683000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-    "pubDate": "16.12.2026 22:50:11",
-    "sortDate": 1797461411000,
     "source": "The Guardian"
   },
   {
@@ -56,13 +91,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Burnham admits he will cut public spending to fund 10-year plan",
-    "link": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
-    "pubDate": "16.12.2026 22:30:56",
-    "sortDate": 1797460256000,
-    "source": "The Guardian"
-  },
-  {
     "title": "What to expect in Andy Burnham’s 10-year plan",
     "link": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
     "pubDate": "16.12.2026 22:30:56",
@@ -70,10 +98,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "UN faces leadership vacuum as security council deadlock exposes divisions",
-    "link": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
-    "pubDate": "16.12.2026 21:41:46",
-    "sortDate": 1797457306000,
+    "title": "Burnham admits he will cut public spending to fund 10-year plan",
+    "link": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+    "pubDate": "16.12.2026 22:30:56",
+    "sortDate": 1797460256000,
     "source": "The Guardian"
   },
   {
@@ -102,13 +130,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
     "pubDate": "16.12.2026 19:45:50",
     "sortDate": 1797450350000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
-    "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-    "pubDate": "16.12.2026 19:43:18",
-    "sortDate": 1797450198000,
     "source": "The Guardian"
   },
   {
@@ -147,81 +168,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-    "pubDate": "16.12.2026 14:00:41",
-    "sortDate": 1797429641000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-    "link": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-    "pubDate": "16.12.2026 14:00:40",
-    "sortDate": 1797429640000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-    "link": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-    "pubDate": "16.12.2026 13:25:17",
-    "sortDate": 1797427517000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
     "link": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
     "pubDate": "16.12.2026 12:00:39",
     "sortDate": 1797422439000,
     "source": "The Guardian"
-  },
-  {
-    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: How do we make peace last?",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Ukraine: War and cold forced nearly 4 million to flee",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Bhutan certified malaria-free by WHO",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
   },
   {
     "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
@@ -287,55 +238,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Cuba facing its ‘most difficult year’ in decades",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Child homicide rates in Latin America and Caribbean triple global average",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
     "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
     "link": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
     "pubDate": "15.12.2026 07:30:14",
@@ -378,55 +280,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-    "pubDate": "14.12.2026 12:00:00",
-    "sortDate": 1797249600000,
-    "source": "UN News"
-  },
-  {
-    "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-    "pubDate": "14.12.2026 12:00:00",
-    "sortDate": 1797249600000,
-    "source": "UN News"
-  },
-  {
-    "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169000",
-    "pubDate": "14.12.2026 12:00:00",
-    "sortDate": 1797249600000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Ukraine under fire",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
-    "pubDate": "14.12.2026 12:00:00",
-    "sortDate": 1797249600000,
-    "source": "UN News"
-  },
-  {
-    "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-    "pubDate": "14.12.2026 12:00:00",
-    "sortDate": 1797249600000,
-    "source": "UN News"
-  },
-  {
-    "title": "El Niño threatens more than 2 million children in Burundi",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
-    "pubDate": "14.12.2026 12:00:00",
-    "sortDate": 1797249600000,
-    "source": "UN News"
-  },
-  {
-    "title": "Serbia: UN official calls for investigation after deadly blast",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-    "pubDate": "14.12.2026 12:00:00",
-    "sortDate": 1797249600000,
-    "source": "UN News"
-  },
-  {
     "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
     "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
     "pubDate": "14.12.2026 09:57:54",
@@ -441,74 +294,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "Treating malnutrition, one child at a time in central Haiti",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168986",
-    "pubDate": "13.12.2026 12:00:00",
-    "sortDate": 1797163200000,
-    "source": "UN News"
-  },
-  {
-    "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168994",
-    "pubDate": "12.12.2026 12:00:00",
-    "sortDate": 1797076800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-    "pubDate": "12.12.2026 12:00:00",
-    "sortDate": 1797076800000,
-    "source": "UN News"
-  },
-  {
     "title": "French journalist accused of making up visit to North Korea for new book",
     "link": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
     "pubDate": "11.12.2026 13:29:19",
     "sortDate": 1796995759000,
     "source": "The Guardian"
-  },
-  {
-    "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-    "pubDate": "11.12.2026 12:00:00",
-    "sortDate": 1796990400000,
-    "source": "UN News"
-  },
-  {
-    "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-    "pubDate": "11.12.2026 12:00:00",
-    "sortDate": 1796990400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Syria’s fragile progress",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-    "pubDate": "11.12.2026 12:00:00",
-    "sortDate": 1796990400000,
-    "source": "UN News"
-  },
-  {
-    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-    "pubDate": "11.12.2026 12:00:00",
-    "sortDate": 1796990400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-    "pubDate": "11.12.2026 12:00:00",
-    "sortDate": 1796990400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-    "pubDate": "11.12.2026 12:00:00",
-    "sortDate": 1796990400000,
-    "source": "UN News"
   },
   {
     "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
