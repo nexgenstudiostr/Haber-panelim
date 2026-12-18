@@ -1,58 +1,142 @@
 [
   {
-    "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
-    "link": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
-    "pubDate": "18.12.2026 00:44:03",
-    "sortDate": 1797554643000,
+    "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+    "pubDate": "18.12.2026 07:31:00",
+    "sortDate": 1797579060000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+    "pubDate": "18.12.2026 07:00:02",
+    "sortDate": 1797577202000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
+    "pubDate": "18.12.2026 06:58:38",
+    "sortDate": 1797577118000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+    "link": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+    "pubDate": "18.12.2026 06:00:04",
+    "sortDate": 1797573604000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘It will be a tough day. You will be tired’: long shifts and low pay in the UK’s Chinese warehouses",
+    "link": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+    "pubDate": "18.12.2026 06:00:04",
+    "sortDate": 1797573604000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+    "pubDate": "18.12.2026 06:00:03",
+    "sortDate": 1797573603000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+    "link": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+    "pubDate": "18.12.2026 06:00:02",
+    "sortDate": 1797573602000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+    "pubDate": "18.12.2026 05:48:48",
+    "sortDate": 1797572928000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+    "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+    "pubDate": "18.12.2026 05:33:27",
+    "sortDate": 1797572007000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+    "pubDate": "18.12.2026 05:31:04",
+    "sortDate": 1797571864000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+    "pubDate": "18.12.2026 05:00:03",
+    "sortDate": 1797570003000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+    "link": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+    "pubDate": "18.12.2026 05:00:03",
+    "sortDate": 1797570003000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+    "pubDate": "18.12.2026 04:55:49",
+    "sortDate": 1797569749000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+    "link": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+    "pubDate": "18.12.2026 03:33:59",
+    "sortDate": 1797564839000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+    "pubDate": "18.12.2026 03:04:26",
+    "sortDate": 1797563066000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+    "pubDate": "18.12.2026 02:51:37",
+    "sortDate": 1797562297000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+    "link": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+    "pubDate": "18.12.2026 02:19:12",
+    "sortDate": 1797560352000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+    "link": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+    "pubDate": "18.12.2026 02:00:54",
+    "sortDate": 1797559254000,
     "source": "The Guardian"
   },
   {
     "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
     "link": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
-    "pubDate": "18.12.2026 00:43:57",
-    "sortDate": 1797554637000,
+    "pubDate": "18.12.2026 02:00:36",
+    "sortDate": 1797559236000,
     "source": "The Guardian"
   },
   {
-    "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-    "pubDate": "18.12.2026 00:43:22",
-    "sortDate": 1797554602000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-    "pubDate": "18.12.2026 00:37:46",
-    "sortDate": 1797554266000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-    "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-    "pubDate": "18.12.2026 00:18:36",
-    "sortDate": 1797553116000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
-    "pubDate": "17.12.2026 23:48:50",
-    "sortDate": 1797551330000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
-    "pubDate": "17.12.2026 23:38:32",
-    "sortDate": 1797550712000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Higher benefits for people who have paid into system under Burnham’s plan",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-    "pubDate": "17.12.2026 22:52:16",
-    "sortDate": 1797547936000,
+    "title": "Two Iranian men jailed for spying on UK-based journalists",
+    "link": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+    "pubDate": "18.12.2026 01:34:24",
+    "sortDate": 1797557664000,
     "source": "The Guardian"
   },
   {
@@ -67,34 +151,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
     "pubDate": "17.12.2026 21:58:47",
     "sortDate": 1797544727000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-    "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-    "pubDate": "17.12.2026 20:13:32",
-    "sortDate": 1797538412000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-    "pubDate": "17.12.2026 20:11:32",
-    "sortDate": 1797538292000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-    "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-    "pubDate": "17.12.2026 20:01:31",
-    "sortDate": 1797537691000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
-    "link": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
-    "pubDate": "17.12.2026 19:29:19",
-    "sortDate": 1797535759000,
     "source": "The Guardian"
   },
   {
@@ -144,41 +200,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
     "pubDate": "17.12.2026 15:09:39",
     "sortDate": 1797520179000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-    "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-    "pubDate": "17.12.2026 14:54:44",
-    "sortDate": 1797519284000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-    "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-    "pubDate": "17.12.2026 14:00:42",
-    "sortDate": 1797516042000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
-    "pubDate": "17.12.2026 14:00:41",
-    "sortDate": 1797516041000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
-    "pubDate": "17.12.2026 14:00:40",
-    "sortDate": 1797516040000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "HSBC prevents AI agents from accessing customer accounts",
-    "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-    "pubDate": "17.12.2026 13:33:05",
-    "sortDate": 1797514385000,
     "source": "The Guardian"
   },
   {
@@ -329,13 +350,6 @@
     "source": "UN News"
   },
   {
-    "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-    "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-    "pubDate": "16.12.2026 11:00:37",
-    "sortDate": 1797418837000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
     "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
     "pubDate": "16.12.2026 01:50:29",
@@ -417,13 +431,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
     "pubDate": "14.12.2026 22:54:23",
     "sortDate": 1797288863000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-    "link": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
-    "pubDate": "14.12.2026 13:45:09",
-    "sortDate": 1797255909000,
     "source": "The Guardian"
   },
   {
@@ -516,12 +523,5 @@
     "pubDate": "11.12.2026 12:00:00",
     "sortDate": 1796990400000,
     "source": "UN News"
-  },
-  {
-    "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-    "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-    "pubDate": "11.12.2026 08:36:51",
-    "sortDate": 1796978211000,
-    "source": "The Guardian"
   }
 ]
