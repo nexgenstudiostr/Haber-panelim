@@ -1,5 +1,12 @@
 [
   {
+    "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+    "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+    "pubDate": "19.12.2026 20:11:49",
+    "sortDate": 1797711109000,
+    "source": "The Guardian"
+  },
+  {
     "title": "Police and courts crack down on France’s pre-Christmas protests",
     "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
     "pubDate": "19.12.2026 19:19:10",
@@ -105,13 +112,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Three die in Derry house fire",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-    "pubDate": "19.12.2026 14:48:23",
-    "sortDate": 1797691703000,
-    "source": "The Guardian"
-  },
-  {
     "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
     "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
     "pubDate": "19.12.2026 14:00:39",
@@ -124,6 +124,13 @@
     "pubDate": "19.12.2026 14:00:38",
     "sortDate": 1797688838000,
     "source": "The Guardian"
+  },
+  {
+    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+    "pubDate": "19.12.2026 12:00:00",
+    "sortDate": 1797681600000,
+    "source": "UN News"
   },
   {
     "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
@@ -231,6 +238,48 @@
     "source": "The Guardian"
   },
   {
+    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+    "pubDate": "18.12.2026 12:00:00",
+    "sortDate": 1797595200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+    "pubDate": "18.12.2026 12:00:00",
+    "sortDate": 1797595200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+    "pubDate": "18.12.2026 12:00:00",
+    "sortDate": 1797595200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+    "pubDate": "18.12.2026 12:00:00",
+    "sortDate": 1797595200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+    "pubDate": "18.12.2026 12:00:00",
+    "sortDate": 1797595200000,
+    "source": "UN News"
+  },
+  {
+    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+    "pubDate": "18.12.2026 12:00:00",
+    "sortDate": 1797595200000,
+    "source": "UN News"
+  },
+  {
     "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
     "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
     "pubDate": "18.12.2026 11:17:06",
@@ -266,6 +315,34 @@
     "source": "The Guardian"
   },
   {
+    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+    "pubDate": "17.12.2026 12:00:00",
+    "sortDate": 1797508800000,
+    "source": "UN News"
+  },
+  {
+    "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+    "pubDate": "17.12.2026 12:00:00",
+    "sortDate": 1797508800000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+    "pubDate": "17.12.2026 12:00:00",
+    "sortDate": 1797508800000,
+    "source": "UN News"
+  },
+  {
+    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+    "pubDate": "17.12.2026 12:00:00",
+    "sortDate": 1797508800000,
+    "source": "UN News"
+  },
+  {
     "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
     "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
     "pubDate": "17.12.2026 09:45:09",
@@ -287,11 +364,109 @@
     "source": "The Guardian"
   },
   {
+    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+    "pubDate": "16.12.2026 12:00:00",
+    "sortDate": 1797422400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+    "pubDate": "16.12.2026 12:00:00",
+    "sortDate": 1797422400000,
+    "source": "UN News"
+  },
+  {
+    "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+    "pubDate": "16.12.2026 12:00:00",
+    "sortDate": 1797422400000,
+    "source": "UN News"
+  },
+  {
+    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+    "pubDate": "16.12.2026 12:00:00",
+    "sortDate": 1797422400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: How do we make peace last?",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+    "pubDate": "16.12.2026 12:00:00",
+    "sortDate": 1797422400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Ukraine: War and cold forced nearly 4 million to flee",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+    "pubDate": "16.12.2026 12:00:00",
+    "sortDate": 1797422400000,
+    "source": "UN News"
+  },
+  {
+    "title": "Bhutan certified malaria-free by WHO",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+    "pubDate": "16.12.2026 12:00:00",
+    "sortDate": 1797422400000,
+    "source": "UN News"
+  },
+  {
     "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
     "link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
     "pubDate": "15.12.2026 14:29:54",
     "sortDate": 1797344994000,
     "source": "The Guardian"
+  },
+  {
+    "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+    "pubDate": "15.12.2026 12:00:00",
+    "sortDate": 1797336000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Cuba facing its ‘most difficult year’ in decades",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+    "pubDate": "15.12.2026 12:00:00",
+    "sortDate": 1797336000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+    "pubDate": "15.12.2026 12:00:00",
+    "sortDate": 1797336000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+    "pubDate": "15.12.2026 12:00:00",
+    "sortDate": 1797336000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+    "pubDate": "15.12.2026 12:00:00",
+    "sortDate": 1797336000000,
+    "source": "UN News"
+  },
+  {
+    "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+    "pubDate": "15.12.2026 12:00:00",
+    "sortDate": 1797336000000,
+    "source": "UN News"
+  },
+  {
+    "title": "Child homicide rates in Latin America and Caribbean triple global average",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+    "pubDate": "15.12.2026 12:00:00",
+    "sortDate": 1797336000000,
+    "source": "UN News"
   },
   {
     "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
@@ -306,6 +481,41 @@
     "pubDate": "15.12.2026 05:00:12",
     "sortDate": 1797310812000,
     "source": "The Guardian"
+  },
+  {
+    "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+    "pubDate": "14.12.2026 12:00:00",
+    "sortDate": 1797249600000,
+    "source": "UN News"
+  },
+  {
+    "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+    "pubDate": "14.12.2026 12:00:00",
+    "sortDate": 1797249600000,
+    "source": "UN News"
+  },
+  {
+    "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169000",
+    "pubDate": "14.12.2026 12:00:00",
+    "sortDate": 1797249600000,
+    "source": "UN News"
+  },
+  {
+    "title": "Security Council LIVE: Ukraine under fire",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+    "pubDate": "14.12.2026 12:00:00",
+    "sortDate": 1797249600000,
+    "source": "UN News"
+  },
+  {
+    "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+    "pubDate": "14.12.2026 12:00:00",
+    "sortDate": 1797249600000,
+    "source": "UN News"
   },
   {
     "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
