@@ -1,23 +1,93 @@
 [
   {
-    "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
-    "pubDate": "22.12.2026 16:05:22",
-    "sortDate": 1797955522000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
-    "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-    "pubDate": "22.12.2026 16:00:56",
-    "sortDate": 1797955256000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
+    "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
     "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-    "pubDate": "22.12.2026 15:59:50",
-    "sortDate": 1797955190000,
+    "pubDate": "22.12.2026 21:24:32",
+    "sortDate": 1797974672000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "New York governor pardons 50 Cent for decades-old drug convictions",
+    "link": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
+    "pubDate": "22.12.2026 21:22:22",
+    "sortDate": 1797974542000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+    "pubDate": "22.12.2026 21:17:10",
+    "sortDate": 1797974230000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+    "pubDate": "22.12.2026 21:15:51",
+    "sortDate": 1797974151000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+    "pubDate": "22.12.2026 20:09:51",
+    "sortDate": 1797970191000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Family of Nolan Wells calls for congressional investigation into death",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
+    "pubDate": "22.12.2026 20:01:46",
+    "sortDate": 1797969706000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
+    "link": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+    "pubDate": "22.12.2026 19:52:54",
+    "sortDate": 1797969174000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "UK grid operator says it may need more cash as balancing costs rise",
+    "link": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+    "pubDate": "22.12.2026 19:32:42",
+    "sortDate": 1797967962000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+    "pubDate": "22.12.2026 18:28:05",
+    "sortDate": 1797964085000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+    "pubDate": "22.12.2026 18:17:04",
+    "sortDate": 1797963424000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Fifth child dies of hypothermia in Gaza as UN says new Israeli government still blocking aid",
+    "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+    "pubDate": "22.12.2026 18:01:51",
+    "sortDate": 1797962511000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+    "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+    "pubDate": "22.12.2026 18:00:09",
+    "sortDate": 1797962409000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – as it happened",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+    "pubDate": "22.12.2026 17:25:09",
+    "sortDate": 1797960309000,
     "source": "The Guardian"
   },
   {
@@ -28,27 +98,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "‘Mr SantaCon’ accused of $1.4m fraud expected to plead guilty on tax charge",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
-    "pubDate": "22.12.2026 15:52:22",
-    "sortDate": 1797954742000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-    "link": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-    "pubDate": "22.12.2026 15:49:56",
-    "sortDate": 1797954596000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-    "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-    "pubDate": "22.12.2026 15:49:52",
-    "sortDate": 1797954592000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
     "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
     "pubDate": "22.12.2026 15:47:35",
@@ -56,38 +105,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Red Cross executives to meet with Trump officials after reports of headquarters sale",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
-    "pubDate": "22.12.2026 15:42:23",
-    "sortDate": 1797954143000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Man found guilty of threatening Andrew Mountbatten-Windsor",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
-    "pubDate": "22.12.2026 15:23:51",
-    "sortDate": 1797953031000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
     "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
     "pubDate": "22.12.2026 15:19:34",
     "sortDate": 1797952774000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
-    "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-    "pubDate": "22.12.2026 15:12:44",
-    "sortDate": 1797952364000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
-    "link": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
-    "pubDate": "22.12.2026 15:03:49",
-    "sortDate": 1797951829000,
     "source": "The Guardian"
   },
   {
@@ -133,25 +154,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits",
+    "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
     "link": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
     "pubDate": "22.12.2026 13:01:03",
     "sortDate": 1797944463000,
     "source": "The Guardian"
-  },
-  {
-    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
-  },
-  {
-    "title": "As super El Niño peaks, impact will last through 2027",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
   },
   {
     "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
@@ -189,13 +196,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-    "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-    "pubDate": "22.12.2026 07:12:12",
-    "sortDate": 1797923532000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
     "link": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
     "pubDate": "22.12.2026 07:00:56",
@@ -224,13 +224,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-    "link": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-    "pubDate": "21.12.2026 16:50:44",
-    "sortDate": 1797871844000,
-    "source": "The Guardian"
-  },
-  {
     "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
     "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
     "pubDate": "21.12.2026 16:37:32",
@@ -243,48 +236,6 @@
     "pubDate": "21.12.2026 16:32:03",
     "sortDate": 1797870723000,
     "source": "The Guardian"
-  },
-  {
-    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Famine projected in three areas of South Sudan by March",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
   },
   {
     "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -315,32 +266,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-    "pubDate": "20.12.2026 12:00:00",
-    "sortDate": 1797768000000,
-    "source": "UN News"
-  },
-  {
-    "title": "The courage to speak out and defend human rights",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-    "pubDate": "20.12.2026 12:00:00",
-    "sortDate": 1797768000000,
-    "source": "UN News"
-  },
-  {
     "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
     "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
     "pubDate": "20.12.2026 06:00:59",
     "sortDate": 1797746459000,
     "source": "The Guardian"
-  },
-  {
-    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-    "pubDate": "19.12.2026 12:00:00",
-    "sortDate": 1797681600000,
-    "source": "UN News"
   },
   {
     "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -357,81 +287,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-    "pubDate": "18.12.2026 12:00:00",
-    "sortDate": 1797595200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-    "pubDate": "18.12.2026 12:00:00",
-    "sortDate": 1797595200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-    "pubDate": "18.12.2026 12:00:00",
-    "sortDate": 1797595200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-    "pubDate": "18.12.2026 12:00:00",
-    "sortDate": 1797595200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-    "pubDate": "18.12.2026 12:00:00",
-    "sortDate": 1797595200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-    "pubDate": "18.12.2026 12:00:00",
-    "sortDate": 1797595200000,
-    "source": "UN News"
-  },
-  {
     "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
     "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
     "pubDate": "18.12.2026 05:33:27",
     "sortDate": 1797572007000,
     "source": "The Guardian"
-  },
-  {
-    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-    "pubDate": "17.12.2026 12:00:00",
-    "sortDate": 1797508800000,
-    "source": "UN News"
-  },
-  {
-    "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-    "pubDate": "17.12.2026 12:00:00",
-    "sortDate": 1797508800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-    "pubDate": "17.12.2026 12:00:00",
-    "sortDate": 1797508800000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-    "pubDate": "17.12.2026 12:00:00",
-    "sortDate": 1797508800000,
-    "source": "UN News"
   },
   {
     "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
@@ -448,80 +308,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: How do we make peace last?",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Ukraine: War and cold forced nearly 4 million to flee",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Bhutan certified malaria-free by WHO",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-    "pubDate": "16.12.2026 12:00:00",
-    "sortDate": 1797422400000,
-    "source": "UN News"
-  },
-  {
     "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
     "link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
     "pubDate": "15.12.2026 14:29:54",
     "sortDate": 1797344994000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Cuba facing its ‘most difficult year’ in decades",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-    "pubDate": "15.12.2026 12:00:00",
-    "sortDate": 1797336000000,
-    "source": "UN News"
-  },
-  {
-    "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
-    "link": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
-    "pubDate": "15.12.2026 07:30:14",
-    "sortDate": 1797319814000,
     "source": "The Guardian"
   }
 ]
