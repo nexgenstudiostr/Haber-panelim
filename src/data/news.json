@@ -1,6 +1,111 @@
 [
   {
-    "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+    "title": "UK borrows less than expected in November as debt interest rates fall",
+    "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+    "pubDate": "22.12.2026 08:05:14",
+    "sortDate": 1797926714000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
+    "link": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+    "pubDate": "22.12.2026 08:00:03",
+    "sortDate": 1797926403000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Children may have been given access to underage gambling for Christmas",
+    "link": "https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet",
+    "pubDate": "22.12.2026 08:00:02",
+    "sortDate": 1797926402000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+    "pubDate": "22.12.2026 07:26:22",
+    "sortDate": 1797924382000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+    "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+    "pubDate": "22.12.2026 07:12:12",
+    "sortDate": 1797923532000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+    "link": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+    "pubDate": "22.12.2026 07:00:59",
+    "sortDate": 1797922859000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+    "link": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+    "pubDate": "22.12.2026 07:00:56",
+    "sortDate": 1797922856000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+    "pubDate": "22.12.2026 06:10:55",
+    "sortDate": 1797919855000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+    "link": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+    "pubDate": "22.12.2026 06:00:58",
+    "sortDate": 1797919258000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "What will happen to more than 200 nature reserves if Natural England is abolished?",
+    "link": "https://www.theguardian.com/environment/2026/dec/22/natural-england-abolished-200-nature-reserves",
+    "pubDate": "22.12.2026 06:00:57",
+    "sortDate": 1797919257000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
+    "link": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
+    "pubDate": "22.12.2026 06:00:56",
+    "sortDate": 1797919256000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
+    "link": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
+    "pubDate": "22.12.2026 06:00:55",
+    "sortDate": 1797919255000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+    "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+    "pubDate": "22.12.2026 05:00:56",
+    "sortDate": 1797915656000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "One Nation tells members of $16m war chest ahead of next federal election",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+    "pubDate": "22.12.2026 04:54:35",
+    "sortDate": 1797915275000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+    "pubDate": "22.12.2026 04:20:53",
+    "sortDate": 1797913253000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
     "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
     "pubDate": "22.12.2026 00:59:17",
     "sortDate": 1797901157000,
@@ -21,13 +126,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
-    "pubDate": "21.12.2026 22:27:16",
-    "sortDate": 1797892036000,
-    "source": "The Guardian"
-  },
-  {
     "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
     "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
     "pubDate": "21.12.2026 21:56:46",
@@ -42,52 +140,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Sydney Swans players foreshadow defamation action against lawyers of women accusing them of sexual assault",
-    "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-    "pubDate": "21.12.2026 21:41:01",
-    "sortDate": 1797889261000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
     "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
     "pubDate": "21.12.2026 21:34:35",
     "sortDate": 1797888875000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-    "pubDate": "21.12.2026 20:43:50",
-    "sortDate": 1797885830000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
-    "link": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-    "pubDate": "21.12.2026 20:00:57",
-    "sortDate": 1797883257000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
-    "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
-    "pubDate": "21.12.2026 19:13:25",
-    "sortDate": 1797880405000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Catching chemical rapists requires paradigm shift in policing, official says",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
-    "pubDate": "21.12.2026 18:05:05",
-    "sortDate": 1797876305000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Manchester City owners received £120m in taxpayer-funded property loans",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
-    "pubDate": "21.12.2026 18:00:41",
-    "sortDate": 1797876041000,
     "source": "The Guardian"
   },
   {
@@ -126,20 +182,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-    "pubDate": "21.12.2026 14:00:39",
-    "sortDate": 1797861639000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-    "pubDate": "21.12.2026 14:00:38",
-    "sortDate": 1797861638000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
     "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
     "pubDate": "21.12.2026 13:49:18",
@@ -151,13 +193,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
     "pubDate": "21.12.2026 12:49:50",
     "sortDate": 1797857390000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Sicily approves €500-a-month grants for young people who stay on the island",
-    "link": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-    "pubDate": "21.12.2026 10:39:38",
-    "sortDate": 1797849578000,
     "source": "The Guardian"
   },
   {
@@ -175,31 +210,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-    "pubDate": "21.12.2026 08:42:47",
-    "sortDate": 1797842567000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-    "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-    "pubDate": "21.12.2026 08:31:35",
-    "sortDate": 1797841895000,
-    "source": "The Guardian"
-  },
-  {
     "title": "China confirms first Mers virus cases since 2015, including one death",
     "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
     "pubDate": "21.12.2026 05:58:56",
     "sortDate": 1797832736000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-    "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-    "pubDate": "21.12.2026 02:00:16",
-    "sortDate": 1797818416000,
     "source": "The Guardian"
   },
   {
@@ -214,13 +228,6 @@
     "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
     "pubDate": "20.12.2026 23:07:02",
     "sortDate": 1797808022000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-    "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-    "pubDate": "20.12.2026 15:52:00",
-    "sortDate": 1797781920000,
     "source": "The Guardian"
   },
   {
@@ -277,13 +284,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
     "pubDate": "18.12.2026 05:33:27",
     "sortDate": 1797572007000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-    "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-    "pubDate": "17.12.2026 21:58:47",
-    "sortDate": 1797544727000,
     "source": "The Guardian"
   },
   {
