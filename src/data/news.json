@@ -1,5 +1,26 @@
 [
   {
+    "title": "New York governor extends moratorium on datacenters until end of 2027",
+    "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+    "pubDate": "25.12.2026 20:12:36",
+    "sortDate": 1798229556000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+    "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+    "pubDate": "25.12.2026 19:15:56",
+    "sortDate": 1798226156000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+    "link": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+    "pubDate": "25.12.2026 18:06:22",
+    "sortDate": 1798221982000,
+    "source": "The Guardian"
+  },
+  {
     "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
     "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
     "pubDate": "25.12.2026 16:49:53",
@@ -63,6 +84,13 @@
     "source": "The Guardian"
   },
   {
+    "title": "Christmas in Gaza: Wishes of peace and justice for all",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+    "pubDate": "25.12.2026 12:00:00",
+    "sortDate": 1798200000000,
+    "source": "UN News"
+  },
+  {
     "title": "Yemen: Women forced into roadside births amid funding cuts",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
     "pubDate": "25.12.2026 12:00:00",
@@ -81,13 +109,6 @@
     "link": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
     "pubDate": "25.12.2026 10:51:45",
     "sortDate": 1798195905000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Several UK festive swims cancelled over new water safety guidelines",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-    "pubDate": "25.12.2026 09:45:58",
-    "sortDate": 1798191958000,
     "source": "The Guardian"
   },
   {
@@ -151,20 +172,6 @@
     "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
     "pubDate": "25.12.2026 02:23:50",
     "sortDate": 1798165430000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-    "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-    "pubDate": "25.12.2026 00:33:24",
-    "sortDate": 1798158804000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-    "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-    "pubDate": "24.12.2026 22:56:45",
-    "sortDate": 1798153005000,
     "source": "The Guardian"
   },
   {
@@ -499,13 +506,6 @@
   {
     "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-    "pubDate": "18.12.2026 12:00:00",
-    "sortDate": 1797595200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
     "pubDate": "18.12.2026 12:00:00",
     "sortDate": 1797595200000,
     "source": "UN News"
