@@ -1,30 +1,177 @@
 [
   {
-    "title": "US launches ‘precision strike’ against Cuba, Trump says",
-    "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-    "pubDate": "28.12.2026 09:04:27",
-    "sortDate": 1798448667000,
+    "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+    "pubDate": "28.12.2026 20:02:43",
+    "sortDate": 1798488163000,
     "source": "The Guardian"
   },
   {
-    "title": "Sikh temple shooting in northern California injures at least six",
-    "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-    "pubDate": "28.12.2026 08:24:49",
-    "sortDate": 1798446289000,
+    "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+    "pubDate": "28.12.2026 19:50:09",
+    "sortDate": 1798487409000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+    "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+    "pubDate": "28.12.2026 19:41:14",
+    "sortDate": 1798486874000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "pubDate": "28.12.2026 19:39:02",
+    "sortDate": 1798486742000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+    "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+    "pubDate": "28.12.2026 19:30:29",
+    "sortDate": 1798486229000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
+    "pubDate": "28.12.2026 19:25:22",
+    "sortDate": 1798485922000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+    "pubDate": "28.12.2026 18:20:10",
+    "sortDate": 1798482010000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+    "link": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+    "pubDate": "28.12.2026 18:00:26",
+    "sortDate": 1798480826000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+    "pubDate": "28.12.2026 17:52:45",
+    "sortDate": 1798480365000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+    "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+    "pubDate": "28.12.2026 17:46:51",
+    "sortDate": 1798480011000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+    "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+    "pubDate": "28.12.2026 17:40:38",
+    "sortDate": 1798479638000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+    "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+    "pubDate": "28.12.2026 17:16:46",
+    "sortDate": 1798478206000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Nancy Guthrie’s daughter and son-in-law speak on missing case for first time: ‘There’s no end in sight’",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+    "pubDate": "28.12.2026 16:51:46",
+    "sortDate": 1798476706000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+    "pubDate": "28.12.2026 16:16:31",
+    "sortDate": 1798474591000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Powerful storms drench US east coast as more than 600,000 without power",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+    "pubDate": "28.12.2026 16:11:20",
+    "sortDate": 1798474280000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+    "pubDate": "28.12.2026 16:05:30",
+    "sortDate": 1798473930000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+    "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+    "pubDate": "28.12.2026 15:00:23",
+    "sortDate": 1798470023000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "First Thing: Trump says US has attacked Cuba",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+    "pubDate": "28.12.2026 14:01:21",
+    "sortDate": 1798466481000,
     "source": "The Guardian"
   },
   {
     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
     "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "pubDate": "28.12.2026 08:24:07",
-    "sortDate": 1798446247000,
+    "pubDate": "28.12.2026 13:06:30",
+    "sortDate": 1798463190000,
     "source": "The Guardian"
   },
   {
-    "title": "Popularity of Japanese anime and manga surges among British teenagers",
-    "link": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
-    "pubDate": "28.12.2026 07:00:14",
-    "sortDate": 1798441214000,
+    "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+    "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+    "pubDate": "28.12.2026 13:02:52",
+    "sortDate": 1798462972000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+    "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+    "pubDate": "28.12.2026 13:00:20",
+    "sortDate": 1798462820000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Bakers bemoan impossible cake designs inspired by AI",
+    "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+    "pubDate": "28.12.2026 12:00:19",
+    "sortDate": 1798459219000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+    "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+    "pubDate": "28.12.2026 09:56:40",
+    "sortDate": 1798451800000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Extreme snowfall kills at least nine in Kashmir region",
+    "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+    "pubDate": "28.12.2026 09:36:50",
+    "sortDate": 1798450610000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+    "pubDate": "28.12.2026 09:07:05",
+    "sortDate": 1798448825000,
     "source": "The Guardian"
   },
   {
@@ -42,31 +189,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-    "pubDate": "28.12.2026 06:14:26",
-    "sortDate": 1798438466000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
-    "link": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
-    "pubDate": "28.12.2026 06:00:13",
-    "sortDate": 1798437613000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
     "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
     "pubDate": "28.12.2026 05:03:56",
     "sortDate": 1798434236000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
-    "link": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
-    "pubDate": "28.12.2026 05:00:13",
-    "sortDate": 1798434013000,
     "source": "The Guardian"
   },
   {
@@ -77,66 +203,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
-    "link": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
-    "pubDate": "28.12.2026 03:20:17",
-    "sortDate": 1798428017000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-    "link": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
-    "pubDate": "28.12.2026 01:18:43",
-    "sortDate": 1798420723000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-    "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
-    "pubDate": "28.12.2026 00:01:05",
-    "sortDate": 1798416065000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
-    "pubDate": "28.12.2026 00:01:04",
-    "sortDate": 1798416064000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "US family killed in crash while driving wrongfully accused son home from jail",
-    "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-    "pubDate": "27.12.2026 22:50:23",
-    "sortDate": 1798411823000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
     "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
     "pubDate": "27.12.2026 22:33:48",
     "sortDate": 1798410828000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-    "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-    "pubDate": "27.12.2026 21:47:29",
-    "sortDate": 1798408049000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-    "link": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-    "pubDate": "27.12.2026 20:55:45",
-    "sortDate": 1798404945000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
-    "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
-    "pubDate": "27.12.2026 20:34:30",
-    "sortDate": 1798403670000,
     "source": "The Guardian"
   },
   {
@@ -175,39 +245,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-    "link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-    "pubDate": "27.12.2026 14:00:56",
-    "sortDate": 1798380056000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
     "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
     "pubDate": "27.12.2026 12:44:01",
     "sortDate": 1798375441000,
     "source": "The Guardian"
-  },
-  {
-    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169077",
-    "pubDate": "27.12.2026 12:00:00",
-    "sortDate": 1798372800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Escalating violence forces thousands to flee in Sudan",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
-    "pubDate": "27.12.2026 12:00:00",
-    "sortDate": 1798372800000,
-    "source": "UN News"
-  },
-  {
-    "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-    "pubDate": "27.12.2026 12:00:00",
-    "sortDate": 1798372800000,
-    "source": "UN News"
   },
   {
     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -231,45 +273,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-    "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-    "pubDate": "27.12.2026 07:00:44",
-    "sortDate": 1798354844000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-    "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-    "pubDate": "27.12.2026 06:00:43",
-    "sortDate": 1798351243000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-    "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-    "pubDate": "27.12.2026 05:40:00",
-    "sortDate": 1798350000000,
-    "source": "The Guardian"
-  },
-  {
     "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
     "link": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
     "pubDate": "27.12.2026 04:00:40",
     "sortDate": 1798344040000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-    "pubDate": "26.12.2026 12:00:00",
-    "sortDate": 1798286400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-    "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-    "pubDate": "26.12.2026 11:00:21",
-    "sortDate": 1798282821000,
     "source": "The Guardian"
   },
   {
@@ -280,46 +287,11 @@
     "source": "The Guardian"
   },
   {
-    "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-    "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-    "pubDate": "26.12.2026 08:00:17",
-    "sortDate": 1798272017000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-    "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-    "pubDate": "26.12.2026 07:27:33",
-    "sortDate": 1798270053000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
     "pubDate": "26.12.2026 07:15:27",
     "sortDate": 1798269327000,
     "source": "The Guardian"
-  },
-  {
-    "title": "At least 14 die in retirement home fire in Brazil",
-    "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-    "pubDate": "26.12.2026 05:27:33",
-    "sortDate": 1798262853000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Christmas in Gaza: Wishes of peace and justice for all",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-    "pubDate": "25.12.2026 12:00:00",
-    "sortDate": 1798200000000,
-    "source": "UN News"
-  },
-  {
-    "title": "Yemen: Women forced into roadside births amid funding cuts",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-    "pubDate": "25.12.2026 12:00:00",
-    "sortDate": 1798200000000,
-    "source": "UN News"
   },
   {
     "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
@@ -329,52 +301,10 @@
     "source": "The Guardian"
   },
   {
-    "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-    "pubDate": "24.12.2026 12:00:00",
-    "sortDate": 1798113600000,
-    "source": "UN News"
-  },
-  {
-    "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-    "pubDate": "24.12.2026 12:00:00",
-    "sortDate": 1798113600000,
-    "source": "UN News"
-  },
-  {
-    "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-    "pubDate": "24.12.2026 12:00:00",
-    "sortDate": 1798113600000,
-    "source": "UN News"
-  },
-  {
-    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-    "pubDate": "24.12.2026 12:00:00",
-    "sortDate": 1798113600000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN urges ratification of cybercrime treaty as threat grows",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-    "pubDate": "24.12.2026 12:00:00",
-    "sortDate": 1798113600000,
-    "source": "UN News"
-  },
-  {
     "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
     "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
     "pubDate": "24.12.2026 04:17:18",
     "sortDate": 1798085838000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-    "pubDate": "23.12.2026 20:55:41",
-    "sortDate": 1798059341000,
     "source": "The Guardian"
   },
   {
@@ -383,145 +313,5 @@
     "pubDate": "23.12.2026 17:14:53",
     "sortDate": 1798046093000,
     "source": "The Guardian"
-  },
-  {
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-    "pubDate": "23.12.2026 12:00:00",
-    "sortDate": 1798027200000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-    "pubDate": "23.12.2026 12:00:00",
-    "sortDate": 1798027200000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-    "pubDate": "23.12.2026 12:00:00",
-    "sortDate": 1798027200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Iran: Repression intensifies a year after protest crackdown",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-    "pubDate": "23.12.2026 12:00:00",
-    "sortDate": 1798027200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-    "pubDate": "23.12.2026 12:00:00",
-    "sortDate": 1798027200000,
-    "source": "UN News"
-  },
-  {
-    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-    "pubDate": "23.12.2026 12:00:00",
-    "sortDate": 1798027200000,
-    "source": "UN News"
-  },
-  {
-    "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-    "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-    "pubDate": "23.12.2026 10:30:22",
-    "sortDate": 1798021822000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "UN80: What’s changed, what’s next and why UN reform matters",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
-  },
-  {
-    "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
-  },
-  {
-    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
-  },
-  {
-    "title": "As super El Niño peaks, impact will last through 2027",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-    "pubDate": "22.12.2026 12:00:00",
-    "sortDate": 1797940800000,
-    "source": "UN News"
-  },
-  {
-    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Famine projected in three areas of South Sudan by March",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-    "pubDate": "21.12.2026 12:00:00",
-    "sortDate": 1797854400000,
-    "source": "UN News"
-  },
-  {
-    "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-    "pubDate": "20.12.2026 12:00:00",
-    "sortDate": 1797768000000,
-    "source": "UN News"
   }
 ]
