@@ -1,6 +1,62 @@
 [
   {
-    "title": "Huge crowds brave the rain for Sydney’s New Year celebrations",
+    "title": "Potentially catastrophic new year storm bears down on California",
+    "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+    "pubDate": "01.01.2027 00:19:54",
+    "sortDate": 1798762794000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "New Traitors contestants include professional poker player and wrestler",
+    "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+    "pubDate": "01.01.2027 00:01:04",
+    "sortDate": 1798761664000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+    "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+    "pubDate": "31.12.2026 23:30:03",
+    "sortDate": 1798759803000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "pubDate": "31.12.2026 23:20:27",
+    "sortDate": 1798759227000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+    "pubDate": "31.12.2026 22:48:10",
+    "sortDate": 1798757290000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+    "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+    "pubDate": "31.12.2026 22:45:18",
+    "sortDate": 1798757118000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+    "pubDate": "31.12.2026 22:14:26",
+    "sortDate": 1798755266000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+    "pubDate": "31.12.2026 20:27:00",
+    "sortDate": 1798748820000,
+    "source": "The Guardian"
+  },
+  {
+    "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
     "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
     "pubDate": "31.12.2026 19:04:51",
     "sortDate": 1798743891000,
@@ -30,36 +86,8 @@
   {
     "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
     "link": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-    "pubDate": "31.12.2026 17:03:59",
-    "sortDate": 1798736639000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-    "pubDate": "31.12.2026 17:00:01",
-    "sortDate": 1798736401000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-    "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-    "pubDate": "31.12.2026 15:55:50",
-    "sortDate": 1798732550000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-    "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-    "pubDate": "31.12.2026 15:51:05",
-    "sortDate": 1798732265000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-    "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-    "pubDate": "31.12.2026 15:46:13",
-    "sortDate": 1798731973000,
+    "pubDate": "31.12.2026 17:03:58",
+    "sortDate": 1798736638000,
     "source": "The Guardian"
   },
   {
@@ -67,13 +95,6 @@
     "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
     "pubDate": "31.12.2026 15:38:06",
     "sortDate": 1798731486000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Potentially catastrophic New Year’s storm threatens southern California",
-    "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-    "pubDate": "31.12.2026 15:24:22",
-    "sortDate": 1798730662000,
     "source": "The Guardian"
   },
   {
@@ -119,6 +140,13 @@
     "source": "The Guardian"
   },
   {
+    "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+    "pubDate": "31.12.2026 13:05:52",
+    "sortDate": 1798722352000,
+    "source": "The Guardian"
+  },
+  {
     "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
     "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
     "pubDate": "31.12.2026 13:05:51",
@@ -145,6 +173,13 @@
     "pubDate": "31.12.2026 13:05:50",
     "sortDate": 1798722350000,
     "source": "The Guardian"
+  },
+  {
+    "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+    "pubDate": "31.12.2026 12:00:00",
+    "sortDate": 1798718400000,
+    "source": "UN News"
   },
   {
     "title": "Gaza and West Bank: Palestinians still facing death and violence",
@@ -203,13 +238,6 @@
     "source": "The Guardian"
   },
   {
-    "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-    "link": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
-    "pubDate": "31.12.2026 10:47:07",
-    "sortDate": 1798714027000,
-    "source": "The Guardian"
-  },
-  {
     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
     "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
     "pubDate": "31.12.2026 10:27:05",
@@ -221,13 +249,6 @@
     "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
     "pubDate": "31.12.2026 06:57:46",
     "sortDate": 1798700266000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
-    "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
-    "pubDate": "31.12.2026 06:18:30",
-    "sortDate": 1798697910000,
     "source": "The Guardian"
   },
   {
@@ -277,20 +298,6 @@
     "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
     "pubDate": "30.12.2026 22:30:00",
     "sortDate": 1798669800000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-    "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-    "pubDate": "30.12.2026 22:27:55",
-    "sortDate": 1798669675000,
-    "source": "The Guardian"
-  },
-  {
-    "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-    "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-    "pubDate": "30.12.2026 19:58:33",
-    "sortDate": 1798660713000,
     "source": "The Guardian"
   },
   {
@@ -513,13 +520,6 @@
   {
     "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-    "pubDate": "23.12.2026 12:00:00",
-    "sortDate": 1798027200000,
-    "source": "UN News"
-  },
-  {
-    "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169065",
     "pubDate": "23.12.2026 12:00:00",
     "sortDate": 1798027200000,
     "source": "UN News"
